@@ -48,3 +48,9 @@ Access data:
 s000001@studenti.polito.it | student | ROLE_STUDENT
 ... | ... | ...
 s000030@studenti.polito.it | student | ROLE_STUDENT
+
+| Username | Password | Role |
+| ------ | ------ | ------ |
+d000001@polito.it | admin | ROLE_PROFESSOR
+... | ... | ...
+d000005@polito.it | admin | ROLE_PROFESSOR
