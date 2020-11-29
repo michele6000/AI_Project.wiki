@@ -64,8 +64,19 @@ The database include the following courses:
 |Sicurezza dei Sistemi Informatici | 403 | SIC2020 | 1-2 |
 In each of these courses are enrolled all the thirty students showen in upside table.
 
+Database include also this active team for course "AI2020" :
+| ID | Name | Status | CPU Limit | HDD Limit | RAM Limit | Instances Limit | Active Instances Limit |
+| ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
+| 435 | Reset | Active | 1000 | 1000 | 1000 | 1 | 1
+| 438 | GameOfCosa | Active | 1000 | 1000 | 1000 | 1 | 1
+Two students are member of this team: s000001 and s000011
 
+For team 438 - Reset there are also these VMs:
+| ID | Owner | CPU | HDD | RAM | Status |
+| ------ | ------ | ------ | ------ | ------ | ------ |
+| 439 | s000002 | 15 | 15 | 15 | Active |
 
-
-
-
+These assignments are available in database for course "AI2020" :
+| ID | Content | Image | Relase Date | Expiry Date |
+| ------ | ------ | ------ | ------ | ------ |
+| 309 | Esercitazione 1 | [BLOB] | 2020-11-28T23:00:00.000+0000 | 2020-12-30T23:00:00.000+0000 |
