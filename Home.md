@@ -54,3 +54,18 @@ s000030@studenti.polito.it | student | ROLE_STUDENT
 d000001@polito.it | admin | ROLE_PROFESSOR
 ... | ... | ...
 d000005@polito.it | admin | ROLE_PROFESSOR
+
+### Database configuration
+The database include the following courses:
+| Course Name | Course ID | Acronimous | Group (min-max) |
+| ------ | ------ | ------ | ------ |
+|Applicazioni Internet | 1 | AI2020 | 1-4 |
+|Programmazione di Sistema | 2 | PDS2020 | 1-4 |
+|Sicurezza dei Sistemi Informatici | 3 | SIC2020 | 1-2 |
+In each of these courses are enrolled all the thirty students showen in upside table.
+
+
+
+
+
+
