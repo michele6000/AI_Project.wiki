@@ -57,11 +57,11 @@ d000005@polito.it | admin | ROLE_PROFESSOR
 
 ### Database configuration
 The database include the following courses:
-| Course Name | Course ID | Acronimous | Group (min-max) |
+| Course Name | VM Type ID | Acronimous | Group (min-max) |
 | ------ | ------ | ------ | ------ |
-|Applicazioni Internet | 1 | AI2020 | 1-4 |
-|Programmazione di Sistema | 2 | PDS2020 | 1-4 |
-|Sicurezza dei Sistemi Informatici | 3 | SIC2020 | 1-2 |
+|Applicazioni Internet | 215 | AI2020 | 1-4 |
+|Programmazione di Sistema | 402 | PDS2020 | 1-4 |
+|Sicurezza dei Sistemi Informatici | 403 | SIC2020 | 1-2 |
 In each of these courses are enrolled all the thirty students showen in upside table.
 
 
