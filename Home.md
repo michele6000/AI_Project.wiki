@@ -52,8 +52,7 @@ s000030@studenti.polito.it | student | ROLE_STUDENT
 | Username | Password | Role |
 | ------ | ------ | ------ |
 d000001@polito.it | admin | ROLE_PROFESSOR
-... | ... | ...
-d000005@polito.it | admin | ROLE_PROFESSOR
+d000002@polito.it | admin | ROLE_PROFESSOR
 
 ### Database configuration
 The database include the following courses:
