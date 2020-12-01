@@ -74,6 +74,7 @@ Database include also this active team for course "AI2020" :
 
 Here is list of students for each team
 | TeamID | StudentID |
+| ------ | ------ |
 | 435 | s000001 |
 | 435 | s000002 |
 | 435 | s000003 |
