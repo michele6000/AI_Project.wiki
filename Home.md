@@ -94,4 +94,6 @@ For team 438 - Reset there are also these VMs:
 These assignments are available in database for course "AI2020" :
 | ID | Content | Image | Relase Date | Expiry Date |
 | ------ | ------ | ------ | ------ | ------ |
-| 309 | Esercitazione 1 | [BLOB] | 2020-11-28T23:00:00.000+0000 | 2020-12-30T23:00:00.000+0000 |
+| 7 | Esercitazione 1 | [BLOB] | 01/12/2020 | 28/12/2020 |
+| 38 | Esercitazione 2 | [BLOB] | 02/12/2020 | 29/12/2020 |
+| 69 | Esercitazione 3 | [BLOB] | 03/12/2020 | 31/12/2020 |
