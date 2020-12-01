@@ -41,6 +41,7 @@ We recommend using the first procedure, to reduce waiting times due to local cod
 Both build procedures are configured in such a way as to load the files present in the ./mariadb-files folder, which already contains registered users, enabled courses, submissions, solutions, etc.
 
 Homepage: http://93.56.104.204:4200/home
+API doc: http://93.56.104.204:8080/docs/api.html
 
 Access data:
 
