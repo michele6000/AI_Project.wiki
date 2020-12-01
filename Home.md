@@ -62,6 +62,7 @@ The database include the following courses:
 |Applicazioni Internet | 215 | AI2020 | 1-4 |
 |Programmazione di Sistema | 402 | PDS2020 | 1-4 |
 |Sicurezza dei Sistemi Informatici | 403 | SIC2020 | 1-2 |
+
 In each of these courses are enrolled all the thirty students showen in upside table.
 
 Database include also this active team for course "AI2020" :
