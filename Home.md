@@ -68,28 +68,28 @@ In each of these courses are enrolled all the thirty students showen in upside t
 Database include also this active team for course "AI2020" :
 | ID | Name | Status | CPU Limit | HDD Limit | RAM Limit | Instances Limit | Active Instances Limit |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| 435 | Reset | Active | 1000 | 1000 | 1000 | 1 | 1 |
-| 438 | GameOfCosa | Pending | | | | | |
-| 439 | GameOfCosa2 | Pending | | | | | |
+| 4 | Reset | Active | 1000 | 1000 | 1000 | 1 | 1 |
+| 5 | GameOfCosa | Pending | | | | | |
+| 6 | GameOfCosa2 | Pending | | | | | |
 
 Here is list of students for each team
 | TeamID | StudentID |
 | ------ | ------ |
-| 435 | s000001 |
-| 435 | s000002 |
-| 435 | s000003 |
-| 435 | s000004 |
-| 438 | s000028 |
-| 438 | s000029 |
-| 438 | s000030 |
-| 439 | s000028 |
-| 439 | s000029 |
-| 439 | s000030 |
+| 4 | s000001 |
+| 4 | s000002 |
+| 4 | s000003 |
+| 4 | s000004 |
+| 5 | s000028 |
+| 5 | s000029 |
+| 5 | s000030 |
+| 6 | s000028 |
+| 6 | s000029 |
+| 6 | s000030 |
 
 For team 438 - Reset there are also these VMs:
 | ID | Owner | CPU | HDD | RAM | Status |
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| 439 | s000002 | 2 | 256 | 512 | Active |
+| 101 | s000002 | 2 | 256 | 512 | PowerOn |
 
 These assignments are available in database for course "AI2020" :
 | ID | Content | Image | Relase Date | Expiry Date |
