@@ -71,7 +71,7 @@ Database include also this active team for course "AI2020" :
 | 435 | Reset | Active | 1000 | 1000 | 1000 | 1 | 1
 | 438 | GameOfCosa | Active | 1000 | 1000 | 1000 | 1 | 1
 
-Two students are member of this team: s000001 and s000011
+Two students are member of team "Reset": s000001, s000002, s000003, s000004
 
 For team 438 - Reset there are also these VMs:
 | ID | Owner | CPU | HDD | RAM | Status |
