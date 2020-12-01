@@ -88,7 +88,7 @@ Here is list of students for each team
 For team 438 - Reset there are also these VMs:
 | ID | Owner | CPU | HDD | RAM | Status |
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| 439 | s000002 | 15 | 15 | 15 | Active |
+| 439 | s000002 | 2 | 256 | 512 | Active |
 
 These assignments are available in database for course "AI2020" :
 | ID | Content | Image | Relase Date | Expiry Date |
