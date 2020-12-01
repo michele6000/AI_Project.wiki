@@ -58,16 +58,26 @@ d000002@polito.it | admin | ROLE_PROFESSOR
 The database include the following courses:
 | Course Name | VM Type ID | Acronimous | Group (min-max) |
 | ------ | ------ | ------ | ------ |
-|Applicazioni Internet | 215 | AI2020 | 1-4 |
-|Programmazione di Sistema | 402 | PDS2020 | 1-4 |
-|Sicurezza dei Sistemi Informatici | 403 | SIC2020 | 1-2 |
+| Applicazioni Internet | 1 | AI2020 | 1-4 |
+| Programmazione di Sistema | 2 | PDS2020 | 1-4 |
+| Sicurezza dei Sistemi Informatici | 3 | SIC2020 | 1-2 |
+
+Each professor is assigned to some courses, as described below.
+
+| Course Name | ProfessorID |
+| ------ | ------ |
+| Applicazioni Internet | d000001 |
+| Applicazioni Internet | d000002 |
+| Programmazione di Sistema | d000001 |
+| Programmazione di Sistema | d000002 |
+| Sicurezza dei Sistemi Informatici | d000001 |
 
 In each of these courses are enrolled all the thirty students showen in upside table.
 
 Database include also this active team for course "AI2020" :
 | ID | Name | Status | CPU Limit | HDD Limit | RAM Limit | Instances Limit | Active Instances Limit |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| 4 | Reset | Active | 1000 | 1000 | 1000 | 1 | 1 |
+| 4 | Reset | Active | 1000 | 1000 | 1000 | 4 | 2 |
 | 5 | GameOfCosa | Pending | | | | | |
 | 6 | GameOfCosa2 | Pending | | | | | |
 
