@@ -68,8 +68,9 @@ In each of these courses are enrolled all the thirty students showen in upside t
 Database include also this active team for course "AI2020" :
 | ID | Name | Status | CPU Limit | HDD Limit | RAM Limit | Instances Limit | Active Instances Limit |
 | ------ | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| 435 | Reset | Active | 1000 | 1000 | 1000 | 1 | 1
-| 438 | GameOfCosa | Active | 1000 | 1000 | 1000 | 1 | 1
+| 435 | Reset | Active | 1000 | 1000 | 1000 | 1 | 1 |
+| 438 | GameOfCosa | Pending | | | | | |
+| 438 | GameOfCosa2 | Pending | | | | | |
 
 Two students are member of team "Reset": s000001, s000002, s000003, s000004
 
